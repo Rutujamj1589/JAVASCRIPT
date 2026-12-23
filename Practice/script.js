@@ -20,7 +20,12 @@
 
 // print 1 to 100 numbers
 
-for(let i = 1; i<= 100; i++){
-    console.log("Numbers = ",i);
+// for(let i = 1; i<= 100; i++){
+//     console.log("Numbers = ",i);
+// }
+// while loop 
+let i = 1;
+while(i<= 100){
+    console.log(i);
+    i++;
 }
-
