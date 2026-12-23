@@ -39,8 +39,16 @@
 // }
 // while(100);
 
-let i = 10;
-while(i>0){
-    console.log(i);
-    i--;
+// let i = 10;
+// while(i>0){
+//     console.log(i);
+//     i--;
+// }
+
+// 1 to 20 even number using for loop
+
+for(let i= 1; i<=20;i++){
+    if(i%2===0){
+        console.log(i);
+    }
 }
