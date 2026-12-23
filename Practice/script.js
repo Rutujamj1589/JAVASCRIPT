@@ -1,7 +1,19 @@
-if(true){
-    var a=12;
-    let b= 10;
-    console.log(b);
+// if(true){
+//     var a=12;
+//     let b= 10;
+//     console.log(b);
 
+// }
+// console.log(a);
+function getgrade(score){
+    if(score>= 90 && score <= 100){
+        console.log("A+");
+    }
+    else if(score >= 80 && score <= 89){
+        return "A";
+    }
+    else{
+        return "Invalid marks";
+    }
 }
-console.log(a);
+let a = getgrade('b');
