@@ -60,10 +60,43 @@
 //     mul*= i;
 //     console.log(mul);
 // }
-let sum = 0;
-for (let i = 1; i<=100; i++){
+// let sum = 0;
+// for (let i = 1; i<=100; i++){
     
-    sum+=i;
+//     sum+=i;
     
+// }
+// console.log(sum);
+
+
+
+
+// functions
+
+function dance(){
+    console.log("dance");
+    console.log("dance");
+    console.log("dance");
+    console.log("dance");
+
 }
-console.log(sum);
+// dance();
+// dance();
+
+
+//arrow function
+
+let fnc = () =>{
+    console.log("Arrow function");
+}
+//fnc();
+
+function dance(v1){
+    console.log(`${v1} naach raha hai!!!!!`);
+} 
+//dance("rutuja");
+function add(v1,v2){
+    let sum = v1 + v2;
+    console.log("Addition",sum);
+}
+add(1,100);
