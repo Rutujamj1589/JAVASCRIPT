@@ -24,8 +24,17 @@
 //     console.log("Numbers = ",i);
 // }
 // while loop 
+// let i = 1;
+// while(i<= 100){
+//     console.log(i);
+//     i++;
+// }
+//do while loop
+
 let i = 1;
-while(i<= 100){
-    console.log(i);
+do{
+    console.log("rutuja",i);
     i++;
+
 }
+while(100);
