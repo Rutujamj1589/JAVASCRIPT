@@ -31,10 +31,16 @@
 // }
 //do while loop
 
-let i = 1;
-do{
-    console.log("rutuja",i);
-    i++;
+// let i = 1;
+// do{
+//     console.log("rutuja",i);
+//     i++;
 
+// }
+// while(100);
+
+let i = 10;
+while(i>0){
+    console.log(i);
+    i--;
 }
-while(100);
