@@ -144,6 +144,11 @@ function abcd(){
 //abcd()();
 
 // IIFE
-(function(){
-    console.log("Rutuja");
-})();
+// (function(){
+//     console.log("Rutuja");
+// })();
+//abcd();
+let abcd = function (){
+    console.log("Hey");
+}
+//abcd();
