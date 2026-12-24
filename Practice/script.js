@@ -141,4 +141,9 @@ function abcd(){
         }
     }
 }
-abcd()();
+//abcd()();
+
+// IIFE
+(function(){
+    console.log("Rutuja");
+})();
