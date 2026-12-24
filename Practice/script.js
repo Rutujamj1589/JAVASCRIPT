@@ -165,3 +165,7 @@ function abcd(){
 let marks = [12,34,3,4,2];
 let mark = marks[0];
 console.log(mark);
+marks[0]=99;
+marks.push(23);
+marks.pop(2);
+marks.shift();
