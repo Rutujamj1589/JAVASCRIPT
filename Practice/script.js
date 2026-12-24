@@ -153,10 +153,15 @@ function abcd(){
 // }
 //abcd();
 
-let mul = (a,b) => {
-    return a*b;
+// let mul = (a,b) => {
+//     return a*b;
     
-}
+// }
 
-let ans = mul(5,2);
-console.log(ans);
+// let ans = mul(5,2);
+// console.log(ans);
+
+// arrays
+let marks = [12,34,3,4,2];
+let mark = marks[0];
+console.log(mark);
