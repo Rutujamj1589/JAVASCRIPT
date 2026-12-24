@@ -99,4 +99,4 @@ function add(v1,v2){
     let sum = v1 + v2;
     console.log("Addition",sum);
 }
-add(1,100);
+//add(1,100);
