@@ -128,5 +128,17 @@ function abcd(){
         console.log(a);
     }
 }
-abcd()();
+//abcd()();
 
+function abcd(){
+    let a = 12;
+    
+    function pqrs(){
+        let b = 14;
+        console.log(a)
+        function amns(){
+            let c = 17;
+        }
+    }
+}
+abcd()();
