@@ -106,10 +106,27 @@ function rutu(){
 }
 //let shri = rutu();
 
-function abcd(val){
-    val();
-}   
-abcd(function(){
-    console.log("hello Rutuja");
-});
+// function abcd(val){
+//     val();
+// }   
+// abcd(function(){
+//     console.log("hello Rutuja");
+// });
+
+// higher order function
+
+function abcd(){
+    return function(){
+        console.log("Hellooo");
+    }
+}
+//abcd()();// here we have used two para because we have called function two time
+
+function abcd(){
+    let a = 89;
+    return function(){
+        console.log(a);
+    }
+}
+abcd()();
 
