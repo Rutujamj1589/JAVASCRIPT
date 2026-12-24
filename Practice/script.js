@@ -148,7 +148,15 @@ function abcd(){
 //     console.log("Rutuja");
 // })();
 //abcd();
-let abcd = function (){
-    console.log("Hey");
-}
+// let abcd = function (){
+//     console.log("Hey");
+// }
 //abcd();
+
+let mul = (a,b) => {
+    return a*b;
+    
+}
+
+let ans = mul(5,2);
+console.log(ans);
