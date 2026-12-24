@@ -100,3 +100,8 @@ function add(v1,v2){
     console.log("Addition",sum);
 }
 //add(1,100);
+
+function rutu(){
+    return 89;
+}
+let shri = rutu();
