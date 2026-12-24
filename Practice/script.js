@@ -104,4 +104,12 @@ function add(v1,v2){
 function rutu(){
     return 89;
 }
-let shri = rutu();
+//let shri = rutu();
+
+function abcd(val){
+    val();
+}   
+abcd(function(){
+    console.log("hello Rutuja");
+});
+
