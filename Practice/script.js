@@ -130,17 +130,17 @@ function abcd(){
 }
 //abcd()();
 
-function abcd(){
-    let a = 12;
+// function abcd(){
+//     let a = 12;
     
-    function pqrs(){
-        let b = 14;
-        console.log(a)
-        function amns(){
-            let c = 17;
-        }
-    }
-}
+//     function pqrs(){
+//         let b = 14;
+//         console.log(a)
+//         function amns(){
+//             let c = 17;
+//         }
+//     }
+// }
 //abcd()();
 
 // IIFE
@@ -163,9 +163,11 @@ function abcd(){
 
 // arrays
 let marks = [12,34,3,4,2];
-let mark = marks[0];
-console.log(mark);
-marks[0]=99;
-marks.push(23);
-marks.pop(2);
-marks.shift();
+// let mark = marks[0];
+// console.log(mark);
+// marks[0]=99;
+// marks.push(23);
+// marks.pop(2);
+// marks.shift();
+let shri = marks.slice(0,3);
+console.log(newarr);
