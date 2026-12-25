@@ -200,3 +200,10 @@ let mark = [12,34,3,4,2];
 
 // },0);
 // console.log(b);
+
+// let arr = [10,20,30,4,90];
+// let any = arr.some(function(val){
+//     return val > 90;
+// });
+// console.log(any);
+
