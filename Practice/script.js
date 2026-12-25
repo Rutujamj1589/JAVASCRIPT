@@ -194,9 +194,9 @@ let mark = [12,34,3,4,2];
 // console.log(b1);
 
 
-let a = [1,2,3,4,5,6,7];
-let b = a.reduce(function(accumulator, val){
-    return accumulator + val ;
+// let a = [1,2,3,4,5,6,7];
+// let b = a.reduce(function(accumulator, val){
+//     return accumulator + val ;
 
-},0);
-console.log(b);
+// },0);
+// console.log(b);
