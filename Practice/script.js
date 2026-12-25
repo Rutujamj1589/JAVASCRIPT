@@ -73,37 +73,37 @@
 
 // functions
 
-function dance(){
-    console.log("dance");
-    console.log("dance");
-    console.log("dance");
-    console.log("dance");
+// function dance(){
+//     console.log("dance");
+//     console.log("dance");
+//     console.log("dance");
+//     console.log("dance");
 
-}
+// }
 // dance();
 // dance();
 
 
 //arrow function
 
-let fnc = () =>{
-    console.log("Arrow function");
-}
+// let fnc = () =>{
+//     console.log("Arrow function");
+// }
 //fnc();
 
-function dance(v1){
-    console.log(`${v1} naach raha hai!!!!!`);
-} 
+// function dance(v1){
+//     console.log(`${v1} naach raha hai!!!!!`);
+// } 
 //dance("rutuja");
-function add(v1,v2){
-    let sum = v1 + v2;
-    console.log("Addition",sum);
-}
+// function add(v1,v2){
+//     let sum = v1 + v2;
+//     console.log("Addition",sum);
+// }
 //add(1,100);
 
-function rutu(){
-    return 89;
-}
+// function rutu(){
+//     return 89;
+// }
 //let shri = rutu();
 
 // function abcd(val){
@@ -115,19 +115,19 @@ function rutu(){
 
 // higher order function
 
-function abcd(){
-    return function(){
-        console.log("Hellooo");
-    }
-}
+// function abcd(){
+//     return function(){
+//         console.log("Hellooo");
+//     }
+// }
 //abcd()();// here we have used two para because we have called function two time
 
-function abcd(){
-    let a = 89;
-    return function(){
-        console.log(a);
-    }
-}
+// function abcd(){
+//     let a = 89;
+//     return function(){
+//         console.log(a);
+//     }
+// }
 //abcd()();
 
 // function abcd(){
@@ -162,12 +162,23 @@ function abcd(){
 // console.log(ans);
 
 // arrays
-let marks = [12,34,3,4,2];
+// let marks = [12,34,3,4,2];
 // let mark = marks[0];
 // console.log(mark);
 // marks[0]=99;
 // marks.push(23);
 // marks.pop(2);
 // marks.shift();
-let shri = marks.slice(0,3);
-console.log(newarr);
+// let shri = marks.slice(0,3);
+// console.log(newarr);
+
+let mark = [12,34,3,4,2];
+// mark.reverse();
+// mark.sort(function(a,b){
+//     return b - a ;
+//     //return a - b;
+// });
+
+mark.forEach(function(val){
+    console.log(val);
+});
