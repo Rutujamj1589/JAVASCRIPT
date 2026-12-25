@@ -207,3 +207,11 @@ let mark = [12,34,3,4,2];
 // });
 // console.log(any);
 
+let f =["mango","orange","banana","papaya"];
+console.log(f[1]);
+
+let r = [];
+r.push("mango");
+console.log(r);
+r.unshift("pineapple");
+console.log(r);
