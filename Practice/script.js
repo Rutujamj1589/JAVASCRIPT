@@ -179,6 +179,16 @@ let mark = [12,34,3,4,2];
 //     //return a - b;
 // });
 
-mark.forEach(function(val){
-    console.log(val);
+// mark.forEach(function(val){
+//     console.log(val);
+// });
+
+// let a = mark.map(function(val){
+//     return val + 1;
+// })
+
+let b = [1,2,3,4,5,6,7,8];
+let b1 = b.filter(function(val){
+    if(val>4) return true;
 });
+console.log(b1);
