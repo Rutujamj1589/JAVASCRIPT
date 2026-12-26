@@ -215,3 +215,13 @@ let mark = [12,34,3,4,2];
 // console.log(r);
 // r.unshift("pineapple");
 // console.log(r);
+
+
+//objects
+let obj = {
+    name : "rutuja",
+    age : 21,
+    marks:97
+};
+console.log(obj.age);
+
