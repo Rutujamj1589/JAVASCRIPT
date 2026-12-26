@@ -225,3 +225,4 @@ let mark = [12,34,3,4,2];
 // };
 // console.log(obj.age);
 
+// started dom manipulation
