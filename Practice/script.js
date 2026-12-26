@@ -226,5 +226,6 @@ let mark = [12,34,3,4,2];
 // console.log(obj.age);
 
 // started dom manipulation
-let a = document.getElementById("vip");
+let a = document.querySelector("h1");
+a.textContent = "rutuja loves panipurii";
 console.log(a);
