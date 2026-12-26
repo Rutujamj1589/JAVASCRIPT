@@ -218,10 +218,10 @@ let mark = [12,34,3,4,2];
 
 
 //objects
-let obj = {
-    name : "rutuja",
-    age : 21,
-    marks:97
-};
-console.log(obj.age);
+// let obj = {
+//     name : "rutuja",
+//     age : 21,
+//     marks:97
+// };
+// console.log(obj.age);
 
