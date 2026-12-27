@@ -226,6 +226,21 @@ let mark = [12,34,3,4,2];
 // console.log(obj.age);
 
 // started dom manipulation
-let a = document.querySelector("h1");
-a.textContent = "rutuja loves panipurii";
-console.log(a);
+// let a = document.querySelector("h1");
+// a.textContent = "rutuja loves panipurii";
+// console.log(a);
+// let h1 = document.createElement("h1");
+// h1.textContent = "Hello Rutu";
+// document.querySelector("body").prepend(h1);
+// or we write document.body.prepend(h1);
+
+let a = document.createElement("a");
+a.href = "https://www.google.com/";
+
+let img = document.createElement("img");
+img.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdyBsvL5Ax5JhQOMN6rCTqmmuMVpcS0EfCJ73qmXwQRg&s=10";
+//document.body.prepend(img);
+a.append(img);
+document.body.prepend(a);
+
+
