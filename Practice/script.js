@@ -234,13 +234,21 @@ let mark = [12,34,3,4,2];
 // document.querySelector("body").prepend(h1);
 // or we write document.body.prepend(h1);
 
-let a = document.createElement("a");
-a.href = "https://www.google.com/";
+// let a = document.createElement("a");
+// a.href = "https://www.google.com/";
 
-let img = document.createElement("img");
-img.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdyBsvL5Ax5JhQOMN6rCTqmmuMVpcS0EfCJ73qmXwQRg&s=10";
-//document.body.prepend(img);
-a.append(img);
-document.body.prepend(a);
+// let img = document.createElement("img");
+// img.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdyBsvL5Ax5JhQOMN6rCTqmmuMVpcS0EfCJ73qmXwQRg&s=10";
+// //document.body.prepend(img);
+// a.append(img);
+// document.body.prepend(a);
+
+
+const button = document.querySelector('#toggle-btn');
+const box = document.querySelector('#info-box');
+
+button.addEventListener('click', () => {
+  box.classList.toggle('hidden');
+});
 
 
