@@ -244,11 +244,14 @@ let mark = [12,34,3,4,2];
 // document.body.prepend(a);
 
 
-const button = document.querySelector('#toggle-btn');
-const box = document.querySelector('#info-box');
+// const button = document.querySelector('#toggle-btn');
+// const box = document.querySelector('#info-box');
 
-button.addEventListener('click', () => {
-  box.classList.toggle('hidden');
-});
+// button.addEventListener('click', () => {
+//   box.classList.toggle('hidden');
+// });
+let h1 = document.querySelector("h1");
+h1.style.color = "Red";
+
 
 
