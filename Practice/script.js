@@ -266,8 +266,8 @@ let mark = [12,34,3,4,2];
 // });
 
 let input = document.querySelector("input");
-input.addEventListener("input",function(data){
-    console.log(data);
+input.addEventListener("input",function(evt){
+    console.log(evt.data);
 }); // this is used to check which data has been typed over there and there data is a variable name . we can give it any name like for e.g evt etc
 
 
