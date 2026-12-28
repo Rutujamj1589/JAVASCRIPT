@@ -253,9 +253,13 @@ let mark = [12,34,3,4,2];
 // let h1 = document.querySelector("h1");
 // h1.style.color = "Red";
 let h1 = document.querySelector("h1");
-h1.addEventListener("dblclick", function(){
+function dblclick(){
     h1.style.color = "yellow";
     h1.style.backgroundColor = "red";
-})
+}
+h1.addEventListener("dblclick", dblclick);
+h1.removeEventListener("dblclick",dblclick);
+
+
 
 
