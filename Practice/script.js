@@ -250,9 +250,12 @@ let mark = [12,34,3,4,2];
 // button.addEventListener('click', () => {
 //   box.classList.toggle('hidden');
 // });
+// let h1 = document.querySelector("h1");
+// h1.style.color = "Red";
 let h1 = document.querySelector("h1");
-h1.style.color = "Red";
-
-
+h1.addEventListener("click", function(){
+    h1.style.color = "yellow";
+    h1.style.backgroundColor = "red";
+})
 
 
