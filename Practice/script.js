@@ -260,10 +260,16 @@ let mark = [12,34,3,4,2];
 // h1.addEventListener("dblclick", dblclick);
 // h1.removeEventListener("dblclick",dblclick);
 
+// let input = document.querySelector("input");
+// input.addEventListener("input",function(){
+//     console.log("Typed!!");
+// });
+
 let input = document.querySelector("input");
-input.addEventListener("input",function(){
-    console.log("Typed!!");
-});
+input.addEventListener("input",function(data){
+    console.log(data);
+}); // this is used to check which data has been typed over there and there data is a variable name . we can give it any name like for e.g evt etc
+
 
 
 
