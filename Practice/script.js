@@ -273,13 +273,27 @@ let mark = [12,34,3,4,2];
     
 // }); // this is used to check which data has been typed over there and there data is a variable name . we can give it any name like for e.g evt etc
 
-let sel = document.querySelector("select");
-let device = document.querySelector("#device");
-sel.addEventListener("change",function(del){
-    // console.log(del.target.value);
-    device.textContent = `${del.target.value} device selected`;
+// let sel = document.querySelector("select");
+// let device = document.querySelector("#device");
+// sel.addEventListener("change",function(del){
+//     // console.log(del.target.value);
+//     device.textContent = `${del.target.value} device selected`;
+// })
+
+
+
+//PRACTICED SOMETHING NEW
+let h1 = document.querySelector("h1");
+window.addEventListener("keydown",function(dets){
+    if(dets.key === " "){
+        h1.textContent = "SPC";
+    }
+    else{
+        h1.textContent = dets.key;
+    }
+    //h1.textContent = dets.key;
+    // console.log(dets);
+
 })
-
-
 
 
