@@ -265,13 +265,20 @@ let mark = [12,34,3,4,2];
 //     console.log("Typed!!");
 // });
 
-let input = document.querySelector("input");
-input.addEventListener("input",function(evt){
-    if(evt.data !== null){
-        console.log(evt.data);
-    }
+// let input = document.querySelector("input");
+// input.addEventListener("input",function(evt){
+//     if(evt.data !== null){
+//         console.log(evt.data);
+//     }
     
-}); // this is used to check which data has been typed over there and there data is a variable name . we can give it any name like for e.g evt etc
+// }); // this is used to check which data has been typed over there and there data is a variable name . we can give it any name like for e.g evt etc
+
+let sel = document.querySelector("select");
+let device = document.querySelector("#device");
+sel.addEventListener("change",function(del){
+    // console.log(del.target.value);
+    device.textContent = `${del.target.value} device selected`;
+})
 
 
 
