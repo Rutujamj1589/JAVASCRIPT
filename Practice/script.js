@@ -283,17 +283,17 @@ let mark = [12,34,3,4,2];
 
 
 //PRACTICED SOMETHING NEW
-let h1 = document.querySelector("h1");
-window.addEventListener("keydown",function(dets){
-    if(dets.key === " "){
-        h1.textContent = "SPC";
-    }
-    else{
-        h1.textContent = dets.key;
-    }
-    //h1.textContent = dets.key;
-    // console.log(dets);
+// let h1 = document.querySelector("h1");
+// window.addEventListener("keydown",function(dets){
+//     if(dets.key === " "){
+//         h1.textContent = "SPC";
+//     }
+//     else{
+//         h1.textContent = dets.key;
+//     }
+//     //h1.textContent = dets.key;
+//     // console.log(dets);
 
-})
+// })
 
 
