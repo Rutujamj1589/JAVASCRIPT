@@ -316,24 +316,25 @@ let mark = [12,34,3,4,2];
 
 
 // practice to create live character counter
-let inp = document.querySelector("input");
-let span = document.querySelector("span");
-let h5 = document.querySelector("h5");
+// let inp = document.querySelector("input");
+// let span = document.querySelector("span");
+// let h5 = document.querySelector("h5");
 
-inp.addEventListener("input",function(){
-    let left = 20 - inp.value.length;
-    if (left < 0){
-        span.textContent = left;
-        span.style.color = "red";
-        h5.style.display = "block";
-        h5.style.color = "red";
+// inp.addEventListener("input",function(){
+//     let left = 20 - inp.value.length;
+//     if (left < 0){
+//         span.textContent = left;
+//         span.style.color = "red";
+//         h5.style.display = "block";
+//         h5.style.color = "red";
 
-    }
-    else{
-        span.textContent = left;
-        h5.style.display = "none";
-        span.style.color = "black";
+//     }
+//     else{
+//         span.textContent = left;
+//         h5.style.display = "none";
+//         span.style.color = "black";
 
-    }
-    // console.log(inp.value.length);
-});
+//     }
+//     // console.log(inp.value.length);
+// });
+
