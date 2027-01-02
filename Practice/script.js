@@ -313,6 +313,9 @@ let mark = [12,34,3,4,2];
 
 // })
 
+
+
+// practice to create live character counter
 let inp = document.querySelector("input");
 let span = document.querySelector("span");
 let h5 = document.querySelector("h5");
