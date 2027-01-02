@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        *{
+        /* *{
             margin: 0;
             padding: 0;
             font-family: "gilroy";
@@ -25,7 +25,7 @@
             height: 100%;
             background-color: #121212;
 
-        }
+        } */
         /* h1{
             color: aliceblue;
             font-size: 10rem;
@@ -37,7 +37,7 @@
             display: none;
         }*/
 
-        #btn{
+        /* #btn{
             padding: 12px 22px;
             background-color: rgb(41, 143, 114);
             color: white;
@@ -46,7 +46,21 @@
         }
         #btn:hover{
             background-color: rgb(24, 82, 66);
+        } */
+
+        p{
+            color: red;
+            font-size: 12px;
         }
+
+        #hide{
+            display: none;
+        }
+
+
+
+
+        
 
 
     </style>
@@ -81,6 +95,32 @@
  <h5 style="display: none;">You have reached the limit!!</h5> -->
 
 
+
+
+<form>
+    <input id="name" type="text" , placeholder="Name">;
+    <div id="hide">
+        <p>Your Name should be greater than 2 characters</p>
+    </div>
+    <br><br>
+    <input type="email" , placeholder="Email">;
+    <br><br>
+
+    <input type="password" , placeholder="password">;
+    <br><br>
+
+    <select>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">other</option>
+    </select>
+    <br><br>
+
+    <textarea placeholder="Tell us about yourself"></textarea>
+    <br><br>
+    <input type="submit">
+    <br><br>
+</form>
  
 
 
