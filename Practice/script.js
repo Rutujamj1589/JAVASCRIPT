@@ -341,18 +341,61 @@ let mark = [12,34,3,4,2];
 
 
 
+// practiced forms and form validations
+// let nm = document.querySelector("#name");
+// let form = document.querySelector("form");
+// let hide = document.querySelector("#hide");
 
-let nm = document.querySelector("#name");
+// form.addEventListener("submit",function(dets){
+//     dets.preventDefault();
+//     if(nm.value.length <= 2){
+//         hide.style.display = "block";
+//     }
+//     else{
+//          hide.style.display = "none";
+//     }
+
+// })
+
+
+let email = document.querySelector("#email");
+let password = document.querySelector("#password");
 let form = document.querySelector("form");
-let hide = document.querySelector("#hide");
+let emailError =document.querySelector("#emailError");
+let passwordError = document.querySelector("#passwordError");
 
 form.addEventListener("submit",function(dets){
     dets.preventDefault();
-    if(nm.value.length <= 2){
-        hide.style.display = "block";
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[a-zA-Z\d@$!%*?&]{8,}$/;
+    document.querySelector("#emailError").style.display = "";
+    document.querySelector("#passwordError").style.display = "";
+
+    let emailans = emailRegex.test(email.value);
+    let passans = passwordRegex.test(password.value);
+
+    let isvalid = true;
+
+    if(!emailans){
+        emailError.textContent = "Email is incorrect";
+        document.querySelector("#emailError").style.display = "initial";
+        isvalid = false;
+
+    };
+
+    if(!passans){
+        passwordError.textContent = "Password is incorrect";
+        document.querySelector("#passwordError").style.display = "initial";
+        isvalid = false;
+    };
+
+    if(isvalid){
+        document.querySelector("#resultMsg").textContent = "Evrything is correct";
     }
     else{
-         hide.style.display = "none";
+         document.querySelector("#resultMsg").style.display = "none";
     }
+
+
 
 })
